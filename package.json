@@ -1,0 +1,14 @@
+{
+  "name": "oila-family-book",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Оила — уютная семейная книга с 3D-сценами, редактором контента и API для Vercel",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "check": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
