@@ -550,7 +550,10 @@
       gens.map(function (g) {
         return '<button type="button" class="filter-chip" data-filter="' + esc(g) + '" aria-pressed="false">' + esc(generationLabel(g)) + ' <span class="filter-chip__count">' + counts[g] + '</span></button>';
       }).join('');
-    var hasTraditions = branch.traditions && branch.traditions.length;
+    var traditions = (branch.traditions || []).filter(function (t) {
+      return t && ((t.title && String(t.title).trim()) || (t.text && String(t.text).trim()));
+    });
+    var hasTraditions = traditions.length > 0;
     var stageClass = branch.theme === 'teal' ? 'theme-teal' : 'theme-amber';
 
     return '<div class="branch-page theme-' + branch.theme + '" data-branch="' + branch.id + '">' +
@@ -617,7 +620,7 @@
               '<div class="traditions-motto"><p>' + esc(branch.motto || '«Там, где нас ждут, всегда тепло»') + '</p></div>' +
             '</div>' +
             '<ol class="traditions-list">' +
-              branch.traditions.map(function (t, i) {
+              traditions.map(function (t, i) {
                 return '<li class="tradition"><span class="tradition__num">' + pad2(i + 1) + '</span><div><h3>' + esc(t.title) + '</h3><p>' + esc(t.text) + '</p></div></li>';
               }).join('') +
             '</ol>' +

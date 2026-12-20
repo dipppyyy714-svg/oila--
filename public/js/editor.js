@@ -89,7 +89,7 @@
           '<div class="editor__top-actions">' +
             '<button type="button" class="editor-btn" data-editor-action="export" title="Скачать резервную копию" aria-label="Скачать резервную копию">' + ctx.icon('i-download') + '<span class="editor-btn__label">Экспорт</span></button>' +
             '<button type="button" class="editor-btn" data-editor-action="import" title="Загрузить данные из файла" aria-label="Загрузить данные из файла">' + ctx.icon('i-upload') + '<span class="editor-btn__label">Импорт</span></button>' +
-            '<button type="button" class="editor-btn" data-editor-action="reset" title="Вернуть демонстрационные данные" aria-label="Вернуть демонстрационные данные">' + ctx.icon('i-rotate') + '<span class="editor-btn__label">Сброс</span></button>' +
+            '<button type="button" class="editor-btn" data-editor-action="reset" title="Вернуть стартовые данные" aria-label="Вернуть стартовые данные">' + ctx.icon('i-rotate') + '<span class="editor-btn__label">Сброс</span></button>' +
             '<button type="button" class="editor-btn editor-btn--accent" id="editor-save" data-editor-action="save" title="Сохранить изменения" aria-label="Сохранить изменения"><span class="editor-dirty-dot"></span>' + ctx.icon('i-check') + '<span class="editor-btn__label" data-editor-save-label>Сохранить</span></button>' +
             '<button type="button" class="editor-btn editor-btn--close" data-editor-action="close" title="Закрыть редактор" aria-label="Закрыть редактор">' + ctx.icon('i-close') + '</button>' +
           '</div>' +
@@ -685,7 +685,7 @@
     ed.dirty = true;
     ed.confirmDelete = false;
     refreshEditor({ resetScroll: true });
-    ctx.toast('Демо-данные восстановлены в редакторе. Нажмите «Сохранить», чтобы применить.');
+    ctx.toast('Стартовые данные восстановлены в редакторе. Нажмите «Сохранить», чтобы применить.');
   }
 
   function requestClose() {

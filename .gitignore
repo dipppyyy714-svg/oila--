@@ -1,0 +1,22 @@
+# Зависимости и логи
+node_modules/
+*.log
+npm-debug.log*
+
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+
+# Локальное хранилище и кэш
+.data/
+.vercel/
+.cache/
+tmp/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
